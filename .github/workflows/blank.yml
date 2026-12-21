@@ -20,7 +20,7 @@ jobs:
       upload_url: '${{ steps.create_release.outputs.upload_url }}'
     steps:
       - name: Create release
-        uses: ncipollo/release-action@v1
+        uses: ncipollo/release-action@339a81892b84b4eeb0f6e744e4574d79d0d9b8dd # v1
         id: create_release
         if: '${{ github.event.inputs.do_release == ''true'' }}'
         with:
@@ -254,7 +254,7 @@ jobs:
           echo "\`\`\`" >> summary.md
 
       - name: Update release with summary
-        uses: ncipollo/release-action@v1
+        uses: ncipollo/release-action@339a81892b84b4eeb0f6e744e4574d79d0d9b8dd # v1
         with:
           allowUpdates: true
           tag: '${{ github.event.inputs.release }}'
